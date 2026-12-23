@@ -27,7 +27,6 @@ $allowedDocs = @(
     "docs/ARCHITECTURE.ko.md",
     "docs/PROJECT_STORY.md",
     "docs/AI_COLLABORATION.md",
-    "docs/INTERVIEW_GUIDE.md",
     "docs/samnik-fact-room-workflow-wireframe.svg"
 )
 $forbiddenExtensions = @(

@@ -50,7 +50,6 @@ docs/*
 !docs/samnik-fact-room-workflow-wireframe.svg
 !docs/PROJECT_STORY.md
 !docs/AI_COLLABORATION.md
-!docs/INTERVIEW_GUIDE.md
 
 # Do not publish document bundles, archives, or recorded material
 *.pdf

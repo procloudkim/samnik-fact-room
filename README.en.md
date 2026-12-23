@@ -24,7 +24,7 @@ The homepage and public data API returned HTTP 200 on August 6, 2026. To run it 
 | Verification | Public CI checks regression fixtures, API and frontend tests, and the frontend build. PostgreSQL integration tests require a separate database environment and were not run in the current public release QA. |
 | Limits | No user comparison with a general GPT plus the same PDF, continuous operations, large-traffic proof, or performance advantage is claimed. |
 
-Read [project story](docs/PROJECT_STORY.md), [architecture](docs/ARCHITECTURE.ko.md), [AI collaboration](docs/AI_COLLABORATION.md), and [interview guide](docs/INTERVIEW_GUIDE.md) for details.
+Read [project story](docs/PROJECT_STORY.md), [architecture](docs/ARCHITECTURE.ko.md), and [AI collaboration](docs/AI_COLLABORATION.md) for details.
 
 ## Responsibility boundary
 

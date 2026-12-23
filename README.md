@@ -26,7 +26,7 @@ OpenDART 공시의 숫자와 원문 근거를 함께 확인하도록 만든 금�
 | 어떻게 확인했나 | 공개 CI에서 synthetic fixture 기반 회귀 테스트, API와 프론트엔드 테스트 및 build를 확인했습니다. PostgreSQL 통합 테스트는 별도 DB 환경이 필요하며 현재 공개 릴리스 QA에서는 실행하지 못했습니다. |
 | 아직 무엇이 부족한가 | 범용 GPT에 같은 PDF를 준 경우와의 사용자 비교, 지속 운영, 대규모 트래픽, 성능 우위는 입증하지 않았습니다. |
 
-추천 읽기 순서는 [프로젝트 판단 기록](docs/PROJECT_STORY.md), [아키텍처와 신뢰 경계](docs/ARCHITECTURE.ko.md), [AI 협업 경계](docs/AI_COLLABORATION.md), [면접 설명 가이드](docs/INTERVIEW_GUIDE.md)입니다.
+추천 읽기 순서는 [프로젝트 판단 기록](docs/PROJECT_STORY.md), [아키텍처와 신뢰 경계](docs/ARCHITECTURE.ko.md), [AI 협업 경계](docs/AI_COLLABORATION.md)입니다.
 
 ## 문제 정의
 
